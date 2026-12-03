@@ -1,0 +1,19 @@
+MOYENNES SCOLAIRES — CRÉER L'APK AVEC UN TÉLÉPHONE ANDROID SEUL
+
+Cette édition contient un workflow GitHub Actions. La compilation se fait sur les serveurs GitHub ; Android Studio n'est pas nécessaire sur votre téléphone.
+
+ÉTAPES
+1. Téléchargez et décompressez Moyennes_Scolaires_Android.zip avec l'application Fichiers de votre téléphone.
+2. Dans le navigateur, connectez-vous à GitHub et créez un nouveau dépôt (repository) nommé moyennes-scolaires. Vous pouvez le laisser privé.
+3. Dans le dépôt, choisissez Add file > Upload files.
+4. Téléversez TOUS les éléments contenus dans le dossier Moyennes_Scolaires_Android, y compris le dossier caché .github avec son sous-dossier workflows. Il faut conserver l'arborescence des dossiers. Vérifiez que package.json, capacitor.config.json et www/index.html sont à la racine du dépôt.
+5. Validez avec Commit changes.
+6. Ouvrez l'onglet Actions du dépôt. Sélectionnez « Construire APK Moyennes Scolaires » puis Run workflow si le lancement automatique n'a pas déjà démarré.
+7. Attendez la fin du travail (statut vert). Ouvrez l'exécution terminée, descendez jusqu'à Artifacts et téléchargez Moyennes-Scolaires-APK.
+8. Décompressez l'archive téléchargée : elle contient app-debug.apk. Touchez ce fichier pour installer l'application. Android peut demander l'autorisation d'installer cette application provenant du navigateur ou du gestionnaire de fichiers ; n'autorisez que le fichier APK que vous venez de faire construire.
+
+IMPORTANT
+- Le dépôt peut rester privé. Ne publiez pas de données personnelles d'élèves dans le dépôt : le projet contient le programme, pas les listes d'élèves.
+- L'APK debug sert aux essais et à une installation personnelle. Ce n'est pas encore une version signée de publication Play Store.
+- Pour toute modification du code, téléversez les fichiers modifiés dans le dépôt ; le workflow reconstruira l'APK.
+- Conservez les sauvegardes JSON des données scolaires. La compilation ou une réinstallation ne doit pas être considérée comme une sauvegarde.

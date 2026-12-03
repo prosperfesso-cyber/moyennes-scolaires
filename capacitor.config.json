@@ -1,0 +1,6 @@
+{
+  "appId": "bj.scolaires.moyennes",
+  "appName": "Moyennes Scolaires",
+  "webDir": "www",
+  "bundledWebRuntime": false
+}

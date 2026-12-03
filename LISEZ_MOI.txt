@@ -1,0 +1,35 @@
+MOYENNES SCOLAIRES - PROJET ANDROID
+===================================
+
+Le dossier www/index.html contient votre application HTML d'origine.
+Le projet est préparé pour être emballé avec Capacitor 8.
+
+PRÉREQUIS SUR UN ORDINATEUR
+- Node.js 22 ou plus récent
+- Android Studio récent
+- Android SDK installé depuis Android Studio
+
+ÉTAPES (Windows, macOS ou Linux)
+1. Décompresser ce dossier.
+2. Ouvrir un terminal dans le dossier Moyennes_Scolaires_Android.
+3. Exécuter : npm install
+4. Exécuter : npm install @capacitor/android
+5. Exécuter : npx cap add android
+6. Exécuter : npx cap sync android
+7. Exécuter : npx cap open android
+8. Dans Android Studio, attendre la synchronisation Gradle.
+9. Pour tester : sélectionner un téléphone connecté ou un émulateur, puis cliquer sur Run.
+10. Pour créer un APK installable : Build > Build Bundle(s) / APK(s) > Build APK(s).
+
+Après toute modification de www/index.html :
+- exécuter npx cap sync android
+- puis reconstruire l'APK dans Android Studio.
+
+IDENTITÉ DE L'APPLICATION
+Nom : Moyennes Scolaires
+Identifiant : bj.scolaires.moyennes
+
+IMPORTANT
+- Le fichier HTML original a été placé dans www/index.html sans réécriture de ses calculs.
+- Testez les fonctions d'impression, d'export CSV et de sauvegarde/restauration sur un vrai appareil : leur comportement peut dépendre de la version Android/WebView et nécessiter des ajustements natifs.
+- Les données sont actuellement enregistrées dans le stockage local du navigateur de l'application. Elles ne sont pas automatiquement synchronisées entre plusieurs téléphones. Faites régulièrement des sauvegardes JSON depuis l'application.

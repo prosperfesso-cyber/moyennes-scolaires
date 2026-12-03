@@ -1,0 +1,17 @@
+{
+  "name": "moyennes-scolaires",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Application Android de calcul des moyennes scolaires",
+  "scripts": {
+    "android:add": "npx cap add android",
+    "sync": "npx cap sync android",
+    "open:android": "npx cap open android"
+  },
+  "dependencies": {
+    "@capacitor/core": "^8.0.0"
+  },
+  "devDependencies": {
+    "@capacitor/cli": "^8.0.0"
+  }
+}
